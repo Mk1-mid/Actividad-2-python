@@ -1,0 +1,33 @@
+1. diferencias entre un bucle por contador y por controlador:
+es que el bucle contador finaliza cuando la variable contador llega la condicion que
+cierra el bucle sea sumando o restando a la variable contador finaliza porque ya 
+cumplio su ciclo limitado por ese condatos
+y el bucle por controlador termina cuando la variable controlador cambia a la 
+condicion porque ya cumplio su proposito y a variable pasa a un false por ejemplo
+o haya una condicion logica que la haga salir por ejemplo == "fin" en un input
+
+2. Ejemplos cotidianos que representen el uso de cada tipo de bucle:
+ciclo=""
+while ciclo!="fin":
+    ciclo=input("escribe fin para salir")
+
+ciclo=10
+while ciclo>0:
+    ciclo-=1
+
+3. el while sirve para hacer bucles que no sabemos cuantas veces necesitamos repetir
+mientras en el for si debe definirce el rango que debe recorrer el ciclo sea para 
+leer una lista o para incrementar una variable una cantidad estipulada de veces
+
+4 un bucle infinito es un bucle while True que se ejecutara siempre ya que no tiene una variable
+controlador  se puede evitar usando una variable controlador igualada a True seria como un while 
+True pero tienes mas control ya que puedes modificar la variable para salir de bucle y se puede 
+detectar cuando no hay deja de imprimir lo que esta dentro del bucle ya que la condicion nunca 
+sera falsa
+
+5 el break saca del ciclo sin importar si la condicion se cumplio o no 
+ y el continue omite la parte restante del ciclo para el siguiente ciclo
+
+6 el mayor error logico es no actualizar la varaible de control o contadora para salir del bucle
+de ese modo creando por accidente un bucle infinito y se solociona metiendo la variable para ser 
+actualizada dentro del contador 
